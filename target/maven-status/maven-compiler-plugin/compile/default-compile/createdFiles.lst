@@ -1,0 +1,5 @@
+com\xpathfixer\ResilientBy.class
+com\xpathfixer\DomReader.class
+com\xpathfixer\ResilientWebDriver.class
+com\xpathfixer\XPathFixer.class
+com\xpathfixer\ResilientWebElement.class
